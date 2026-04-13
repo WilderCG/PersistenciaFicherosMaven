@@ -1,0 +1,9 @@
+{
+  "frontend": ["api", "auth"],
+  "api": ["database", "utils"],
+  "auth": ["database", "crypto"],
+  "database": ["core", "utils"],
+  "utils": ["core"],
+  "crypto": ["core"],
+  "core": []
+}

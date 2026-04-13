@@ -1,0 +1,6 @@
+{
+  "host": "localhost",
+  "port": 8080,
+  "theme": "dark",
+  "maxUsers": 100
+}

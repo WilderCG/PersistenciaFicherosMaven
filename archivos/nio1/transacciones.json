@@ -1,0 +1,11 @@
+[
+  { "id": "T1001", "userId": "U001", "type": "DEPOSIT", "amount": 5000.0 },
+  { "id": "T1002", "userId": "U002", "type": "DEPOSIT", "amount": 20000.0 },
+  { "id": "T1003", "userId": "U001", "type": "WITHDRAW", "amount": 1000.0 },
+  { "id": "T1004", "userId": "U003", "type": "DEPOSIT", "amount": 5000.0 },
+  { "id": "T1005", "userId": "U002", "type": "WITHDRAW", "amount": 8000.0 },
+  { "id": "T1006", "userId": "U001", "type": "WITHDRAW", "amount": 2000.0 },
+  { "id": "T1007", "userId": "U004", "type": "DEPOSIT", "amount": 15000.0 },
+  { "id": "T1008", "userId": "U002", "type": "WITHDRAW", "amount": 3500.0 },
+  { "id": "T1009", "userId": "U003", "type": "WITHDRAW", "amount": 12000.0 }
+]

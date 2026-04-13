@@ -1,0 +1,10 @@
+Java es un lenguaje de programacion de proposito general, concurrente, orientado
+a  objetos  y  disenado para tener tan pocas dependencias de implementacion como
+sea  posible.  Su  intencion es permitir que los desarrolladores de aplicaciones
+escriban  el  programa  una  vez  y lo ejecuten en cualquier dispositivo, lo que
+quiere  decir  que el codigo que es ejecutado en una plataforma no tiene que ser
+recompilado  para  correr  en otra. Java es uno de los lenguajes de programacion
+mas  populares  en uso, particularmente para aplicaciones de cliente-servidor de
+web.  El  lenguaje  fue  desarrollado  originalmente  por  James Gosling, de Sun
+Microsystems,  y  publicado  en  1995  como  un  componente  fundamental  de  la
+plataforma.                                                                     
